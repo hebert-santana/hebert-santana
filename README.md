@@ -42,11 +42,6 @@ I am a data enthusiast with a passion for mathematics, statistics, and programmi
 
 ---
 
-<!--START_SECTION:spotify-->
-### 🎧 Spotify Playing
- 
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/view?uid=z09zgzc1f80haqa8htymyoayo&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&bar_color=53b14f&bar_color_cover=false)](https://spotify-github-profile.vercel.app/api/view?uid=z09zgzc1f80haqa8htymyoayo&redirect=true)  
-<!--END_SECTION:spotify-->
 
 
 
