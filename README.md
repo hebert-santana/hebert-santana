@@ -1,15 +1,15 @@
 <!-- Header -->
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Hebert%20Santana&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Data%20Analysis%20%7C%20Mathematics%20%7C%20Technology&descSize=16&descAlignY=58" alt="Hebert Santana | Data Analysis, Mathematics and Technology" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B0A,50:111816,100:080B0A&height=190&section=header&text=Hebert%20Santana&fontSize=42&fontColor=E6EDF3&fontAlignY=36&desc=Data%20Analysis%20%7C%20Mathematics%20%7C%20Technology&descSize=16&descFontColor=00C781&descAlignY=58" alt="Hebert Santana | Data Analysis, Mathematics and Technology" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Mathematics+and+Statistics;Data+Analysis+and+Programming;Always+learning+and+improving" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=00C781&center=true&vCenter=true&width=650&lines=Mathematics+and+Statistics;Data+Analysis+and+Programming;Always+learning+and+improving" alt="Typing introduction" />
   </a>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=hebert-santana&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
-    <img src="https://img.shields.io/github/followers/hebert-santana?style=flat-square&color=0EA5E9&label=FOLLOWERS" alt="GitHub followers" />
+    <img src="https://komarev.com/ghpvc/?username=hebert-santana&style=flat-square&color=00C781&label=PROFILE+VIEWS" alt="Profile views" />
+    <img src="https://img.shields.io/github/followers/hebert-santana?style=flat-square&color=00C781&label=FOLLOWERS" alt="GitHub followers" />
   </p>
 
 </div>
@@ -33,9 +33,9 @@ I like working with data, looking for patterns, and using analysis to better und
 
   <br/>
 
-  <img src="https://img.shields.io/badge/Statistics-0F172A?style=for-the-badge&logo=wolfram&logoColor=white" alt="Statistics" />
-  <img src="https://img.shields.io/badge/Data_Analysis-0F172A?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Data Analysis" />
-  <img src="https://img.shields.io/badge/Google_Sheets-0F172A?style=for-the-badge&logo=googlesheets&logoColor=34A853" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/Statistics-161B22?style=for-the-badge&logo=wolfram&logoColor=white" alt="Statistics" />
+  <img src="https://img.shields.io/badge/Data_Analysis-161B22?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Data Analysis" />
+  <img src="https://img.shields.io/badge/Google_Sheets-161B22?style=for-the-badge&logo=googlesheets&logoColor=34A853" alt="Google Sheets" />
 
 </div>
 
@@ -61,19 +61,19 @@ I like working with data, looking for patterns, and using analysis to better und
 <div align="center">
 
   <a href="https://github.com/hebert-santana">
-    <img src="https://img.shields.io/github/followers/hebert-santana?label=Followers&style=for-the-badge&logo=github&color=2563EB" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/hebert-santana?label=Followers&style=for-the-badge&logo=github&color=00C781" alt="GitHub followers" />
   </a>
   <a href="https://github.com/hebert-santana?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20repositories-View%20on%20GitHub-0F172A?style=for-the-badge&logo=github" alt="Public repositories" />
+    <img src="https://img.shields.io/badge/Public%20repositories-View%20on%20GitHub-161B22?style=for-the-badge&logo=github" alt="Public repositories" />
   </a>
   <a href="https://github.com/hebert-santana/portfolio-website">
-    <img src="https://img.shields.io/github/last-commit/hebert-santana/portfolio-website?style=for-the-badge&label=Portfolio%20update&color=0EA5E9" alt="Portfolio last commit" />
+    <img src="https://img.shields.io/github/last-commit/hebert-santana/portfolio-website?style=for-the-badge&label=Portfolio%20update&color=00C781" alt="Portfolio last commit" />
   </a>
 
   <br/><br/>
 
   <a href="https://github.com/hebert-santana">
-    <img src="https://img.shields.io/badge/Explore%20my%20repositories-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" />
+    <img src="https://img.shields.io/badge/Explore%20my%20repositories-GitHub-161B22?style=for-the-badge&logo=github&logoColor=00C781" alt="Explore my GitHub repositories" />
   </a>
 
 </div>
@@ -83,18 +83,18 @@ I like working with data, looking for patterns, and using analysis to better und
 <div align="center">
 
   <a href="mailto:hebert.fsantana@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=00C781" alt="Email" />
   </a>
   <a href="https://www.instagram.com/hebert_santanna">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=00C781" alt="Instagram" />
   </a>
   <a href="https://open.spotify.com/user/z09zgzc1f80haqa8htymyoayo">
-    <img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" />
+    <img src="https://img.shields.io/badge/Spotify-161B22?style=for-the-badge&logo=spotify&logoColor=00C781" alt="Spotify" />
   </a>
   <a href="https://github.com/hebert-santana">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=00C781" alt="GitHub" />
   </a>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B0A,50:111816,100:080B0A&height=100&section=footer" alt="" />
