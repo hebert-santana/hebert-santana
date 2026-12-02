@@ -1,10 +1,10 @@
 <!-- Header -->
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Hebert%20Santana&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Data%20Analysis%20%7C%20Mathematics%20%7C%20Technology&descSize=16&descAlignY=58" alt="Hebert Santana — Data Analysis, Mathematics and Technology" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Hebert%20Santana&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Data%20Analysis%20%7C%20Mathematics%20%7C%20Technology&descSize=16&descAlignY=58" alt="Hebert Santana | Data Analysis, Mathematics and Technology" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Mathematics+%26+Statistics+enthusiast;Turning+data+into+insights;Always+learning%2C+building+and+evolving" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Mathematics+and+Statistics;Data+Analysis+and+Programming;Always+learning+and+improving" alt="Typing introduction" />
   </a>
 
   <p>
@@ -16,14 +16,14 @@
 
 ## 👋 About me
 
-I'm Hebert Santana, a mathematics graduate with a strong interest in **data analysis, statistics, programming, and technology**.
+I'm Hebert Santana. I have a degree in Mathematics from UFMG and an interest in data analysis, statistics, and programming.
 
-I enjoy transforming data into useful insights, solving problems, and building projects that combine analytical thinking with practical applications. I'm continuously developing my skills in data and software.
+I like working with data, looking for patterns, and using analysis to better understand problems. I'm currently developing my skills in Python, SQL, and data science, while working on personal projects and exploring new tools.
 
-- 🎓 Bachelor's degree in **Mathematics — UFMG**
-- 📊 Focused on **Data Analysis, Statistics, and Data Science**
-- 🐍 Learning and building with **Python and SQL**
-- 🚀 Always exploring new tools, technologies, and ways to solve problems
+- 🎓 Degree in Mathematics from **UFMG**
+- 📊 Interests: **Data Analysis, Statistics, and Data Science**
+- 🐍 Currently studying and using **Python and SQL**
+- 📚 Courses and training through **Data Science Academy, Coursera, and Alura**
 
 ## 🧰 Technologies & tools
 
@@ -33,28 +33,28 @@ I enjoy transforming data into useful insights, solving problems, and building p
 
   <br/>
 
-  <img src="https://img.shields.io/badge/Statistics-0F172A?style=for-the-badge&logo= wolfram&logoColor=white" alt="Statistics" />
+  <img src="https://img.shields.io/badge/Statistics-0F172A?style=for-the-badge&logo=wolfram&logoColor=white" alt="Statistics" />
   <img src="https://img.shields.io/badge/Data_Analysis-0F172A?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Data Analysis" />
   <img src="https://img.shields.io/badge/Google_Sheets-0F172A?style=for-the-badge&logo=googlesheets&logoColor=34A853" alt="Google Sheets" />
 
 </div>
 
-## 🚀 Featured projects
+## 🚀 Projects
 
 | Project | Description | Repository |
 |---|---|---|
-| **Portfolio Website** | Portfolio to showcase data analysis and data science projects. | [View project](https://github.com/hebert-santana/portfolio-website) |
-| **Google Data Analytics** | Capstone and projects from Google's Data Analytics Professional Certificate. | [View project](https://github.com/hebert-santana/google-capstone-cyclistic) |
-| **Python for Data Science** | Projects developed throughout my Python and Data Science learning path. | [View project](https://github.com/hebert-santana/Formacao-Python-para-Data-Science) |
-| **Pixel Counter** | A tool to count the total number of pixels in an uploaded image. | [View project](https://github.com/hebert-santana/contador-de-pixel) |
+| **Portfolio Website** | My portfolio for data analysis and data science projects. | [View project](https://github.com/hebert-santana/portfolio-website) |
+| **Google Data Analytics** | Projects from the Google Data Analytics Professional Certificate. | [View project](https://github.com/hebert-santana/google-capstone-cyclistic) |
+| **Python for Data Science** | Exercises and projects developed during my Python and Data Science studies. | [View project](https://github.com/hebert-santana/Formacao-Python-para-Data-Science) |
+| **Pixel Counter** | A simple tool to count the pixels in an image. | [View project](https://github.com/hebert-santana/contador-de-pixel) |
 
 ## 🎓 Education & certifications
 
-- **Bachelor's Degree in Mathematics** — Universidade Federal de Minas Gerais (UFMG)
-- **Data Science studies** — Data Science Academy, Coursera, and Alura
+- **Bachelor's Degree in Mathematics**, Universidade Federal de Minas Gerais (UFMG)
+- **Data Science studies**, Data Science Academy, Coursera, and Alura
 - [Google Data Analytics Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/FGJ46KJEMQLF)
-- [Python for Data Science](https://cursos.alura.com.br/degree/certificate/11cf7e15-0540-4baa-9788-cca17d17b56b) — Alura
-- [Data Analysis with Google Sheets](https://cursos.alura.com.br/degree/certificate/a952a1e6-cdda-40da-a2f6-a1ed75d2a107) — Alura
+- [Python for Data Science](https://cursos.alura.com.br/degree/certificate/11cf7e15-0540-4baa-9788-cca17d17b56b), Alura
+- [Data Analysis with Google Sheets](https://cursos.alura.com.br/degree/certificate/a952a1e6-cdda-40da-a2f6-a1ed75d2a107), Alura
 
 ## 📊 GitHub dashboard
 
@@ -77,7 +77,7 @@ I enjoy transforming data into useful insights, solving problems, and building p
 
 </div>
 
-## 🤝 Let's connect
+## 🤝 Contact
 
 <div align="center">
 
@@ -93,10 +93,6 @@ I enjoy transforming data into useful insights, solving problems, and building p
   <a href="https://github.com/hebert-santana">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-
-  <br/><br/>
-
-  *Thanks for visiting my profile! Feel free to explore my repositories.*
 
 </div>
 
