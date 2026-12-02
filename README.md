@@ -56,24 +56,25 @@ I like working with data, looking for patterns, and using analysis to better und
 - [Python for Data Science](https://cursos.alura.com.br/degree/certificate/11cf7e15-0540-4baa-9788-cca17d17b56b), Alura
 - [Data Analysis with Google Sheets](https://cursos.alura.com.br/degree/certificate/a952a1e6-cdda-40da-a2f6-a1ed75d2a107), Alura
 
-## 📊 GitHub dashboard
+## 📊 GitHub
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hebert-santana&show_icons=true&hide_border=true&hide=prs,issues&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hebert-santana&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Most used programming languages" />
+  <a href="https://github.com/hebert-santana">
+    <img src="https://img.shields.io/github/followers/hebert-santana?label=Followers&style=for-the-badge&logo=github&color=2563EB" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/hebert-santana?tab=repositories">
+    <img src="https://img.shields.io/badge/Public%20repositories-View%20on%20GitHub-0F172A?style=for-the-badge&logo=github" alt="Public repositories" />
+  </a>
+  <a href="https://github.com/hebert-santana/portfolio-website">
+    <img src="https://img.shields.io/github/last-commit/hebert-santana/portfolio-website?style=for-the-badge&label=Portfolio%20update&color=0EA5E9" alt="Portfolio last commit" />
+  </a>
 
-  <br/>
+  <br/><br/>
 
-  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=hebert-santana&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-### ⏱️ Coding activity
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=hebert&api_domain=wakapi.dev&bg_color=1A202C&title_color=2F855A&icon_color=2F855A&text_color=ffffff&custom_title=Wakapi%20Stats&layout=compact&range=all_time" alt="Wakapi coding activity" />
+  <a href="https://github.com/hebert-santana">
+    <img src="https://img.shields.io/badge/Explore%20my%20repositories-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" />
+  </a>
 
 </div>
 
